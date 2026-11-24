@@ -58,6 +58,4 @@ Used the install documentation from https://bartonbytes.com/posts/configure-pi-h
 5. I used dig to check that this was working: **dig @127.0.0.1 google.com -p 5533**
 6. Once confirmed it was working, I then needed to tell Pi-hole to use Unbound as the DNS resolver. I enabled this by going to Pi-hole admin then Settings > DNS > Custom DNS Servers and enabled it by typing 127.0.0.1#5533 in the text box as well as disabling the original DNS resolver which was Google.
 7. Finally, I checked that it was working by running **dig @127.0.0.1 youtube.com** and confirmed it was working.
-   
-# Closing Thoughts
-I am not going to make any configuration changes on Pi-hole yet and instead am going to monitor for about a week or two to see what changes I will need to implement. 
+
