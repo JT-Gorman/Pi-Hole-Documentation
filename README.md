@@ -46,7 +46,7 @@ When Chrome does this depends on how you configured DNS for your machine. If the
 To avoid disabling secure DNS, you can replace it with network wide secure DNS with Unbound.
 
 ## Setting Up Unbound
-Unbound is a self hosted DNS resolved that does lookups directly against the internet's DNS serversm so you do not depend on a public DNS provider such as Google or Cloudflare.
+Unbound is a self hosted DNS resolver that does lookups directly against the internet's DNS serversm so you do not depend on a public DNS provider such as Google or Cloudflare.
 
 Think of a public resolver as a assistant that you have hired to make calls for you. It is convenient and fast but the assistant knows every number you have requested. With Unbound, you are making those calls yourself using a program on your own machine. It remembers the answers by caching them, so repeat lookups are instant.
 
